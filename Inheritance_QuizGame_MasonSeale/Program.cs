@@ -172,6 +172,10 @@ namespace Inheritance_QuizGame_MasonSeale
                     _holder = false;
                     break;
                 }
+                else
+                {
+                    Console.WriteLine("Invalid");
+                }
             }
             if(_holder == _answerAsBool)
             {
