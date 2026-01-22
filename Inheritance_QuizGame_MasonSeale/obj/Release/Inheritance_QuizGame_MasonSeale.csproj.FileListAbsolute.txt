@@ -1,0 +1,7 @@
+C:\Users\seale\Desktop\new project holder\Inheritance_QuizGame_MasonSeale\Inheritance_QuizGame_MasonSeale\bin\Release\Inheritance_QuizGame_MasonSeale.exe.config
+C:\Users\seale\Desktop\new project holder\Inheritance_QuizGame_MasonSeale\Inheritance_QuizGame_MasonSeale\bin\Release\Inheritance_QuizGame_MasonSeale.exe
+C:\Users\seale\Desktop\new project holder\Inheritance_QuizGame_MasonSeale\Inheritance_QuizGame_MasonSeale\bin\Release\Inheritance_QuizGame_MasonSeale.pdb
+C:\Users\seale\Desktop\new project holder\Inheritance_QuizGame_MasonSeale\Inheritance_QuizGame_MasonSeale\obj\Release\Inheritance_QuizGame_MasonSeale.csproj.AssemblyReference.cache
+C:\Users\seale\Desktop\new project holder\Inheritance_QuizGame_MasonSeale\Inheritance_QuizGame_MasonSeale\obj\Release\Inheritance_QuizGame_MasonSeale.csproj.CoreCompileInputs.cache
+C:\Users\seale\Desktop\new project holder\Inheritance_QuizGame_MasonSeale\Inheritance_QuizGame_MasonSeale\obj\Release\Inheritance_QuizGame_MasonSeale.exe
+C:\Users\seale\Desktop\new project holder\Inheritance_QuizGame_MasonSeale\Inheritance_QuizGame_MasonSeale\obj\Release\Inheritance_QuizGame_MasonSeale.pdb
